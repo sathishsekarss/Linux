@@ -21,3 +21,4 @@ app/
     └── unit/
 ```
 1. Use "cd -" to jump to previous directory.
+1. Clear the screen: Use Ctrl + L or reset if weird characters mess up your terminal display.
